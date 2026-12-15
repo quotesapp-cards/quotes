@@ -87,3 +87,5 @@ html[lang="en"] .dev img.fr{display:none}
 .dev{display:flex;flex-direction:column;align-items:center}.dev .bz{width:var(--pw)}
 .hero .wrap{grid-template-columns:1fr}.hero .copy{padding-bottom:20px}.hero .dev{margin-bottom:calc(var(--pw)*-.4)}nav a.h{display:none}
 }
+
+.store{display:inline-block;line-height:0}.store img{height:52px;width:auto}.store img.en{display:none}html[lang="en"] .store img.en{display:block}html[lang="en"] .store img.fr{display:none}
