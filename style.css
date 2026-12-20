@@ -81,7 +81,7 @@ html[lang="en"] .dev img.fr{display:none}
 @media(max-width:1000px){
 .note.l{flex-direction:row}
 .step,.step:nth-child(even){grid-template-columns:1fr;gap:26px}.step:nth-child(even) .stage{order:0}
-.note{position:static;transform:none;margin-top:8px;font-size:13px}.note i{display:none}
+.note{display:none}
 .note span{width:auto;padding:0!important;text-align:center!important}
 .note::before{content:"•";color:var(--orange);margin-right:6px}
 .dev{display:flex;flex-direction:column;align-items:center}.dev .bz{width:var(--pw)}
